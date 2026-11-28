@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-28T07:08:16+10:30",
+  "updated": "2026-11-29T07:10:39+10:30",
   "picks": [
+    {
+      "date": "2026-11-29",
+      "artist": "Ewa Justka",
+      "track": "SHOW ME YOUR GUTS",
+      "album": "TEASING SUN",
+      "year": 2024,
+      "blurb": "London-based Polish synth builder who plays her own handmade circuits: TEASING SUN is short, overdriven bursts of squelching acid, donk and noise-techno, hard and funny in equal measure.",
+      "similar_to": [
+        "Blawan",
+        "Helena Hauff",
+        "Aho Ssan"
+      ],
+      "bandcamp_url": "https://ewajustka.bandcamp.com/album/teasing-sun",
+      "bandcamp_album_id": 3010958090,
+      "bandcamp_track_id": 3889363995,
+      "artwork_url": "https://f4.bcbits.com/img/a2955571101_10.jpg",
+      "artwork_path": "artwork/2026-11-29-ewa-justka.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-11-28",
       "artist": "Elkotsh",
