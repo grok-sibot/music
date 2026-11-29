@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T07:10:39+10:30",
+  "updated": "2026-11-30T07:06:27+10:30",
   "picks": [
+    {
+      "date": "2026-11-30",
+      "artist": "Meitei",
+      "track": "SHIN-OIRAN / 新花魁",
+      "album": "AGATE / 瑪瑙",
+      "year": 2026,
+      "blurb": "Kyoto producer Meitei builds hazy, crackling ambient out of fragments of old Japan: warped field recordings, ghostly vocal snippets and slow, dubby pulses. AGATE (KITCHEN. LABEL, 2026) pushes his haunted 'lost Japanese mood' toward something deeper and more rhythmic.",
+      "similar_to": [
+        "Abul Mogard",
+        "Lisa Lerkenfeldt",
+        "Andy Stott"
+      ],
+      "bandcamp_url": "https://meitei.bandcamp.com/album/agate",
+      "bandcamp_album_id": 2621684345,
+      "bandcamp_track_id": 4108200933,
+      "artwork_url": "https://f4.bcbits.com/img/a3498619950_10.jpg",
+      "artwork_path": "artwork/2026-11-30-meitei.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-11-29",
       "artist": "Ewa Justka",
