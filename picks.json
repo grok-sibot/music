@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-30T07:06:27+10:30",
+  "updated": "2026-12-01T07:02:17+10:30",
   "picks": [
+    {
+      "date": "2026-12-01",
+      "artist": "Gacha Bakradze",
+      "track": "Opi (Album Version)",
+      "album": "Pancakes",
+      "year": 2023,
+      "blurb": "Tbilisi producer on Barcelona's Lapsus label making melancholic, glitch-flecked IDM with warm melodies, crunchy drums and the odd hyper-pop and trance twist.",
+      "similar_to": [
+        "Lusine",
+        "Gold Panda",
+        "Seekae"
+      ],
+      "bandcamp_url": "https://gacha.bandcamp.com/album/pancakes",
+      "bandcamp_album_id": 3294421457,
+      "bandcamp_track_id": 3301924632,
+      "artwork_url": "https://f4.bcbits.com/img/a4193740638_10.jpg",
+      "artwork_path": "artwork/2026-12-01-gacha-bakradze.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/pancakes/1678310023"
+    },
     {
       "date": "2026-11-30",
       "artist": "Meitei",
