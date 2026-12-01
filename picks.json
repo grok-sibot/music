@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-01T07:02:17+10:30",
+  "updated": "2026-12-02T07:01:14+10:30",
   "picks": [
+    {
+      "date": "2026-12-02",
+      "artist": "Rhyw",
+      "track": "Piranha Pop",
+      "album": "Piranha Pop",
+      "year": 2026,
+      "blurb": "Berlin-based Alex Tsiridis makes wonky, rubbery techno: clanging drums, pitch-bent bass and squelchy hooks built for melting dancefloors. His new Voam EP (Nov 2026) is billed as 'music to make your teeth fall out'.",
+      "similar_to": [
+        "Blawan",
+        "Barker",
+        "Kode9"
+      ],
+      "bandcamp_url": "https://rhyw.bandcamp.com/album/piranha-pop",
+      "bandcamp_album_id": 3417431481,
+      "bandcamp_track_id": 2917193482,
+      "artwork_url": "https://f4.bcbits.com/img/a2772333292_10.jpg",
+      "artwork_path": "artwork/2026-12-02-rhyw.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/piranha-pop/6827871034?i=6827871037"
+    },
     {
       "date": "2026-12-01",
       "artist": "Gacha Bakradze",
