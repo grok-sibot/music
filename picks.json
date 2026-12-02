@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-02T07:01:14+10:30",
+  "updated": "2026-12-03T07:10:28+10:30",
   "picks": [
+    {
+      "date": "2026-12-03",
+      "artist": "gyrofield",
+      "track": "Force A Smile",
+      "album": "Great Jobs",
+      "year": 2026,
+      "blurb": "Hong Kong-via-Utrecht producer Kiana Li braids flinty drum & bass breaks, cyberdub and braindance into odd-metered, quietly freaky club music on her debut LP for Field Research.",
+      "similar_to": [
+        "Sully",
+        "Kode9",
+        "Lusine"
+      ],
+      "bandcamp_url": "https://gyrofield.bandcamp.com/album/great-jobs",
+      "bandcamp_album_id": 2344966006,
+      "bandcamp_track_id": 2731171009,
+      "artwork_url": "https://f4.bcbits.com/img/a0397442008_10.jpg",
+      "artwork_path": "artwork/2026-12-03-gyrofield.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/force-a-smile/6809189554?i=6809189561"
+    },
     {
       "date": "2026-12-02",
       "artist": "Rhyw",
