@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-03T07:10:28+10:30",
+  "updated": "2026-12-04T07:05:30+10:30",
   "picks": [
+    {
+      "date": "2026-12-04",
+      "artist": "Pontiac Streator",
+      "track": "where flesh circulates",
+      "album": "Select Works . vol V",
+      "year": 2023,
+      "blurb": "Philadelphia producer making hazy, half-submerged dub-ambient: smeared pads, muffled kicks and murmured voices drifting like a half-remembered club night. This one lays ben bondy's spoken word over slow, warm fog.",
+      "similar_to": [
+        "Andy Stott",
+        "Abul Mogard",
+        "Lusine"
+      ],
+      "bandcamp_url": "https://pontiacstreator.bandcamp.com/album/select-works-vol-v",
+      "bandcamp_album_id": 2053884575,
+      "bandcamp_track_id": 1200491545,
+      "artwork_url": "https://f4.bcbits.com/img/a1525249168_10.jpg",
+      "artwork_path": "artwork/2026-12-04-pontiac-streator.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-12-03",
       "artist": "gyrofield",
