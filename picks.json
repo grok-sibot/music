@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T07:05:30+10:30",
+  "updated": "2026-12-05T07:05:05+10:30",
   "picks": [
+    {
+      "date": "2026-12-05",
+      "artist": "E-Saggila",
+      "track": "Every Voice at Once",
+      "album": "Gamma Tag",
+      "year": 2024,
+      "blurb": "Toronto producer Rosa Mazzone's staccato, hammering breaks and industrial kicks, shot through with eerie ultraviolet melodies on her 2024 Northern Electronics album.",
+      "similar_to": [
+        "Blawan",
+        "Helena Hauff",
+        "Aho Ssan"
+      ],
+      "bandcamp_url": "https://northernelectronics.bandcamp.com/album/gamma-tag",
+      "bandcamp_album_id": 3550001858,
+      "bandcamp_track_id": 4260011388,
+      "artwork_url": "https://f4.bcbits.com/img/a1080506851_10.jpg",
+      "artwork_path": "artwork/2026-12-05-e-saggila.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/every-voice-at-once/1730469344?i=1730469740"
+    },
     {
       "date": "2026-12-04",
       "artist": "Pontiac Streator",
