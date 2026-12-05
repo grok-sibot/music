@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T07:05:05+10:30",
+  "updated": "2026-12-06T07:08:22+10:30",
   "picks": [
+    {
+      "date": "2026-12-06",
+      "artist": "Malibu",
+      "track": "Spicy City",
+      "album": "Vanities",
+      "year": 2025,
+      "blurb": "Barbara Braccini's 2025 YEAR0001 album is slow-motion ambient pop: oceanic synth swells, choral haze and whispered vocals that dissolve into each other.",
+      "similar_to": [
+        "Oneohtrix Point Never",
+        "Lisa Lerkenfeldt",
+        "Abul Mogard"
+      ],
+      "bandcamp_url": "https://mmmmalibu.bandcamp.com/album/vanities",
+      "bandcamp_album_id": 1793935908,
+      "bandcamp_track_id": 690235316,
+      "artwork_url": "https://f4.bcbits.com/img/a4229798352_10.jpg",
+      "artwork_path": "artwork/2026-12-06-malibu.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/spicy-city/1823209522?i=1823209532"
+    },
     {
       "date": "2026-12-05",
       "artist": "E-Saggila",
