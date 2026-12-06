@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-06T07:08:22+10:30",
+  "updated": "2026-12-07T07:04:46+10:30",
   "picks": [
+    {
+      "date": "2026-12-07",
+      "artist": "Dwarde",
+      "track": "So True",
+      "album": "So True / One For Me / Get Away / Forever",
+      "year": 2023,
+      "blurb": "Darlington jungle producer Dinn Warde makes rolling, chopped-amen jungle in the classic 93–96 mould, with misty pads and deep subs under the breaks. His first solo EP for Deep Jungle hits hard.",
+      "similar_to": [
+        "Sully",
+        "Kode9",
+        "Seekae"
+      ],
+      "bandcamp_url": "https://deepjungle.bandcamp.com/album/dat075-dwarde-so-true-one-for-me-get-away-forever",
+      "bandcamp_album_id": 1887368184,
+      "bandcamp_track_id": null,
+      "artwork_url": "https://f4.bcbits.com/img/a3963818966_10.jpg",
+      "artwork_path": "artwork/2026-12-07-dwarde.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/so-true/1710877319?i=1710877320"
+    },
     {
       "date": "2026-12-06",
       "artist": "Malibu",
