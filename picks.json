@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-07T07:04:46+10:30",
+  "updated": "2026-12-08T07:10:37+10:30",
   "picks": [
+    {
+      "date": "2026-12-08",
+      "artist": "Atrice",
+      "track": "Runnersihldub",
+      "album": "Default Settings",
+      "year": 2026,
+      "blurb": "Munich producer whose debut LP on Ilian Tape (Skee Mask's label, Oct 2026) moves between ambient, breakbeat, drum & bass and techno over 12 tracks.",
+      "similar_to": [
+        "Sully",
+        "Barker",
+        "Lusine"
+      ],
+      "bandcamp_url": "https://iliantape.bandcamp.com/album/itlp24-default-settings",
+      "bandcamp_album_id": 1554483793,
+      "bandcamp_track_id": 2598971230,
+      "artwork_url": "https://f4.bcbits.com/img/a2451936454_10.jpg",
+      "artwork_path": "artwork/2026-12-08-atrice.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-12-07",
       "artist": "Dwarde",
