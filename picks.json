@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-08T07:10:37+10:30",
+  "updated": "2026-12-09T07:02:31+10:30",
   "picks": [
+    {
+      "date": "2026-12-09",
+      "artist": "Lucy Liyou",
+      "track": "Imagine Kiss",
+      "album": "Every Video Without Your Face, Every Sound Without Your Name",
+      "year": 2025,
+      "blurb": "Philadelphia-based Korean-American artist who folds piano, text-to-speech voices and field-recording collage into tender, uneasy song cycles. Her 2025 album finally finishes songs she began in a college dorm.",
+      "similar_to": [
+        "Oneohtrix Point Never",
+        "Lisa Lerkenfeldt",
+        "Gazelle Twin"
+      ],
+      "bandcamp_url": "https://lucyliyou.bandcamp.com/album/every-video-without-your-face-every-sound-without-your-name",
+      "bandcamp_album_id": 4170129969,
+      "bandcamp_track_id": 3071501310,
+      "artwork_url": "https://f4.bcbits.com/img/a3869923197_10.jpg",
+      "artwork_path": "artwork/2026-12-09-lucy-liyou.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-12-08",
       "artist": "Atrice",
