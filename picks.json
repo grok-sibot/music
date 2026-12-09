@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-09T07:02:31+10:30",
+  "updated": "2026-12-10T07:16:41+10:30",
   "picks": [
+    {
+      "date": "2026-12-10",
+      "artist": "Nikki Nair",
+      "track": "Tapir Spectrum",
+      "album": "Majestic Animals",
+      "year": 2026,
+      "blurb": "Atlanta producer Nikki Nair's first solo EP for Hyperdub turns blunt MIDI instruments into springy, playful club tracks that wobble between footwork, breaks and bass music. Odd and bouncy, but it hits hard.",
+      "similar_to": [
+        "Kode9",
+        "Daphni",
+        "Blawan"
+      ],
+      "bandcamp_url": "https://nikkinair.bandcamp.com/album/majestic-animals",
+      "bandcamp_album_id": 3050420395,
+      "bandcamp_track_id": 375048855,
+      "artwork_url": "https://f4.bcbits.com/img/a0631020899_10.jpg",
+      "artwork_path": "artwork/2026-12-10-nikki-nair.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/tapir-spectrum/6812028087?i=6812028090"
+    },
     {
       "date": "2026-12-09",
       "artist": "Lucy Liyou",
