@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-10T07:16:41+10:30",
+  "updated": "2026-12-11T07:06:06+10:30",
   "picks": [
+    {
+      "date": "2026-12-11",
+      "artist": "Jake Muir",
+      "track": "reservoir of memory",
+      "album": "the hum of your veiled voice",
+      "year": 2020,
+      "blurb": "LA sound artist and field recordist who dissolves found sounds and vinyl crackle into slow, submerged dub-ambient haze. Made for walks where the parklands bleed into the mix.",
+      "similar_to": [
+        "Andy Stott",
+        "Abul Mogard",
+        "Lisa Lerkenfeldt"
+      ],
+      "bandcamp_url": "https://jakemuir.bandcamp.com/album/the-hum-of-your-veiled-voice",
+      "bandcamp_album_id": 1827334692,
+      "bandcamp_track_id": 1490481751,
+      "artwork_url": "https://f4.bcbits.com/img/a0656621987_10.jpg",
+      "artwork_path": "artwork/2026-12-11-jake-muir.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-12-10",
       "artist": "Nikki Nair",
