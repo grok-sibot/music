@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T07:06:06+10:30",
+  "updated": "2026-12-12T07:03:35+10:30",
   "picks": [
+    {
+      "date": "2026-12-12",
+      "artist": "Sami Galbi",
+      "track": "Dakchi Hani",
+      "album": "Ylh Bye Bye",
+      "year": 2025,
+      "blurb": "Swiss-Moroccan producer who welds chaabi and raï street-party rhythms to swirling psychedelic synths, bouncy club drums and Auto-Tuned Darija vocals. His 2025 debut on Geneva's Bongo Joe is pure sunshine-walk energy.",
+      "similar_to": [
+        "Kode9"
+      ],
+      "bandcamp_url": "https://samigalbi.bandcamp.com/album/ylh-bye-bye",
+      "bandcamp_album_id": 3276482109,
+      "bandcamp_track_id": 2845452146,
+      "artwork_url": "https://f4.bcbits.com/img/a3352140524_10.jpg",
+      "artwork_path": "artwork/2026-12-12-sami-galbi.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/dakchi-hani/1809969422?i=1809969424"
+    },
     {
       "date": "2026-12-11",
       "artist": "Jake Muir",
