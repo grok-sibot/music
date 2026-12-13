@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-13T07:09:50+10:30",
+  "updated": "2026-12-14T07:03:12+10:30",
   "picks": [
+    {
+      "date": "2026-12-14",
+      "artist": "Hyph11E",
+      "track": "Encrust",
+      "album": "Aperture",
+      "year": 2020,
+      "blurb": "Shanghai producer and SVBKVLT mainstay whose debut album bends club rhythms into knotty, bass-heavy forms that sit between deconstructed club and dub-shaded techno. Dense and physical, but full of space.",
+      "similar_to": [
+        "Kode9",
+        "Andy Stott",
+        "Blawan"
+      ],
+      "bandcamp_url": "https://svbkvlt.bandcamp.com/album/aperture",
+      "bandcamp_album_id": 1031645175,
+      "bandcamp_track_id": 929314942,
+      "artwork_url": "https://f4.bcbits.com/img/a0205058176_10.jpg",
+      "artwork_path": "artwork/2026-12-14-hyph11e.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/encrust/1531296738?i=1531296739"
+    },
     {
       "date": "2026-12-13",
       "artist": "Hagop Tchaparian",
