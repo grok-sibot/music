@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-14T07:03:12+10:30",
+  "updated": "2026-12-15T07:10:11+10:30",
   "picks": [
+    {
+      "date": "2026-12-15",
+      "artist": "Ana Lua Caiano",
+      "track": "Deixem O Morto Morrer",
+      "album": "Vou Ficar Neste Quadrado",
+      "year": 2024,
+      "blurb": "Lisbon artist who loops rural Portuguese group singing, field recordings and synths over insistent, industrial-edged beats. Confrontational, hypnotic and very much her own thing.",
+      "similar_to": [
+        "Gazelle Twin",
+        "Marie Davidson"
+      ],
+      "bandcamp_url": "https://analuacaiano.bandcamp.com/album/vou-ficar-neste-quadrado",
+      "bandcamp_album_id": 967425578,
+      "bandcamp_track_id": 3248399732,
+      "artwork_url": "https://f4.bcbits.com/img/a1907326613_10.jpg",
+      "artwork_path": "artwork/2026-12-15-ana-lua-caiano.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/deixem-o-morto-morrer/1828644761?i=1828644762"
+    },
     {
       "date": "2026-12-14",
       "artist": "Hyph11E",
