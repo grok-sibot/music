@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-15T07:10:11+10:30",
+  "updated": "2026-12-17T08:47:10+10:30",
   "picks": [
+    {
+      "date": "2026-12-16",
+      "artist": "kotomoko",
+      "track": "polygoniystävä / hyönteiset herää / ikkunan välissä / glonky / pulkka",
+      "album": "naamapuisto",
+      "year": 2026,
+      "blurb": "Finnish artist making drifting tape ambient and collage, stitching moody guitar fragments and small textural sounds into two long, unhurried pieces. Soft, strange and easy to sink into.",
+      "similar_to": [
+        "Abul Mogard",
+        "Lisa Lerkenfeldt",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://kotomoko.bandcamp.com/album/naamapuisto",
+      "bandcamp_album_id": 3111992079,
+      "bandcamp_track_id": 2450204658,
+      "artwork_url": "https://f4.bcbits.com/img/a1964145257_10.jpg",
+      "artwork_path": "artwork/2026-12-16-kotomoko.jpg",
+      "apple_music_url": null
+    },
     {
       "date": "2026-12-15",
       "artist": "Ana Lua Caiano",
