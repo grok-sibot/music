@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-17T08:47:10+10:30",
+  "updated": "2026-12-17T08:47:23+10:30",
   "picks": [
+    {
+      "date": "2026-12-17",
+      "artist": "Jung dj",
+      "track": "Little Amp",
+      "album": "Spring Back, Ball Forward",
+      "year": 2026,
+      "blurb": "Stockholm multi-instrumentalist Randy Riback, recording as Jung dj, runs the spacious, angular shapes of 90s post-rock through bedroom electronics and saturated, overdriven amp tones. Wistful one moment, blunt and heavy the next.",
+      "similar_to": [
+        "Andy Stott",
+        "Seekae",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://jungdeejay.bandcamp.com/album/spring-back-ball-forward",
+      "bandcamp_album_id": 2224763752,
+      "bandcamp_track_id": 142355098,
+      "artwork_url": "https://f4.bcbits.com/img/a0474821039_10.jpg",
+      "artwork_path": "artwork/2026-12-17-jung-dj.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/little-amp/6822858207?i=6822858212"
+    },
     {
       "date": "2026-12-16",
       "artist": "kotomoko",
