@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-17T08:47:23+10:30",
+  "updated": "2026-12-18T07:11:19+10:30",
   "picks": [
+    {
+      "date": "2026-12-18",
+      "artist": "Sansibar",
+      "track": "4DIGITGHOST",
+      "album": "Targeted Individuals",
+      "year": 2020,
+      "blurb": "Finnish producer Sunny Seppä makes taut, glitchy electro with acid edges and a sci-fi paranoia streak. His self-released debut LP shifts from rubbery machine funk to pitch-black dancefloor tools.",
+      "similar_to": [
+        "Helena Hauff",
+        "Blawan",
+        "Kode9"
+      ],
+      "bandcamp_url": "https://sansibar.bandcamp.com/album/targeted-individuals",
+      "bandcamp_album_id": 3647418321,
+      "bandcamp_track_id": 3574346403,
+      "artwork_url": "https://f4.bcbits.com/img/a0446635711_10.jpg",
+      "artwork_path": "artwork/2026-12-18-sansibar.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/4digitghost/6832290860?i=6832290865"
+    },
     {
       "date": "2026-12-17",
       "artist": "Jung dj",
