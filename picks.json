@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-18T07:11:19+10:30",
+  "updated": "2026-12-19T07:05:36+10:30",
   "picks": [
+    {
+      "date": "2026-12-19",
+      "artist": "Yushh",
+      "track": "Self Couscous",
+      "album": "Look Mum No Hands",
+      "year": 2023,
+      "blurb": "Bristol producer and Pressure Dome founder Jen Hartley makes soundsystem-ready broken techno that folds halfstep bass, footwork and glitched jungle into sleek, rolling club shapes. Her debut EP for Wisdom Teeth shifts from cavernous 130 bpm swing to intricate, Planet Mu-style rhythmic detours.",
+      "similar_to": [
+        "Kode9",
+        "Blawan",
+        "Andy Stott"
+      ],
+      "bandcamp_url": "https://yushh.bandcamp.com/album/look-mum-no-hands",
+      "bandcamp_album_id": 4128485711,
+      "bandcamp_track_id": 837452270,
+      "artwork_url": "https://f4.bcbits.com/img/a3243176423_10.jpg",
+      "artwork_path": "artwork/2026-12-19-yushh.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/self-couscous/1656725430?i=1656725434"
+    },
     {
       "date": "2026-12-18",
       "artist": "Sansibar",
