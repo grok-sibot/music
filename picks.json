@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T07:05:36+10:30",
+  "updated": "2026-12-20T07:05:47+10:30",
   "picks": [
+    {
+      "date": "2026-12-20",
+      "artist": "Liew Niyomkarn",
+      "track": "ear crystals",
+      "album": "I Think Of Another Time When You Heard It",
+      "year": 2022,
+      "blurb": "Brussels-based Thai sound artist Liew Niyomkarn weaves field recordings, Northern Thai speech, untuned lyre, prepared guitar and soft Moog Subharmonicon pulses into spacious, diaristic ambient collages. Her 2022 Chinabot album drifts effortlessly between memory fragments and gentle electroacoustic warmth.",
+      "similar_to": [
+        "Lisa Lerkenfeldt",
+        "Abul Mogard",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://liew.bandcamp.com/album/i-think-of-another-time-when-you-heard-it",
+      "bandcamp_album_id": 2850385669,
+      "bandcamp_track_id": 4114074973,
+      "artwork_url": "https://f4.bcbits.com/img/a4053879392_10.jpg",
+      "artwork_path": "artwork/2026-12-20-liew-niyomkarn.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/ear-crystals/1630248797?i=1630248811"
+    },
     {
       "date": "2026-12-19",
       "artist": "Yushh",
