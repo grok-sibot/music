@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-20T07:05:47+10:30",
+  "updated": "2026-12-21T07:05:39+10:30",
   "picks": [
+    {
+      "date": "2026-12-21",
+      "artist": "Rainy Miller",
+      "track": "Marked, 2020.",
+      "album": "Joseph, What Have You Done?",
+      "year": 2025,
+      "blurb": "Preston-born, Manchester-based producer Rainy Miller weaves drizzly ambient, ragged industrial noise, and murky sub-bass into a stark \"Northern Gothic\" sound on Joseph, What Have You Done? (Fixed Abode, 2025). Marked, 2020. pairs brooding, half-spoken confessionals with fractured electronics and cavernous dub weight.",
+      "similar_to": [
+        "Andy Stott",
+        "Kode9",
+        "Gazelle Twin"
+      ],
+      "bandcamp_url": "https://rainymiller.bandcamp.com/album/joseph-what-have-you-done",
+      "bandcamp_album_id": 1121493036,
+      "bandcamp_track_id": 512738180,
+      "artwork_url": "https://f4.bcbits.com/img/a3744298875_10.jpg",
+      "artwork_path": "artwork/2026-12-21-rainy-miller.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/marked-2020/1793234661?i=1793234666"
+    },
     {
       "date": "2026-12-20",
       "artist": "Liew Niyomkarn",
