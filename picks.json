@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-21T07:05:39+10:30",
+  "updated": "2026-12-22T07:07:00+10:30",
   "picks": [
+    {
+      "date": "2026-12-22",
+      "artist": "Erik Luebs",
+      "track": "A Step To The Edge",
+      "album": "Reversing Time",
+      "year": 2026,
+      "blurb": "California-born, Osaka-based producer Erik Luebs crafts taut, hypnotic techno built around shimmering reflective synths and buoyant, tightly sculpted drums. On Reversing Time for Rotterdam's Nous'klaer Audio, \"A Step To The Edge\" balances crisp rhythmic drive with airy melodic lift.",
+      "similar_to": [
+        "Barker",
+        "Lusine",
+        "Blawan"
+      ],
+      "bandcamp_url": "https://nousklaer.bandcamp.com/album/reversing-time",
+      "bandcamp_album_id": 3905254535,
+      "bandcamp_track_id": 2952501593,
+      "artwork_url": "https://f4.bcbits.com/img/a2510055328_10.jpg",
+      "artwork_path": "artwork/2026-12-22-erik-luebs.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/a-step-to-the-edge/1889179571?i=1889179576"
+    },
     {
       "date": "2026-12-21",
       "artist": "Rainy Miller",
