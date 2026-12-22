@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22T07:07:00+10:30",
+  "updated": "2026-12-23T07:12:41+10:30",
   "picks": [
+    {
+      "date": "2026-12-23",
+      "artist": "Dame Area",
+      "track": "Si no es hoy cuando es",
+      "album": "Toda la verdad sobre Dame Area",
+      "year": 2024,
+      "blurb": "Barcelona-based Italian-Catalan duo Silvia Konstance and Viktor L. Crux fuse live metallic percussion, industrial-tribal polyrhythms, and taut minimal-synth basslines into ferocious, club-ready EBM and post-punk. On their 2024 Mannequin Records album Toda la verdad sobre Dame Area, opener \"Si no es hoy cuando es\" sets urgent Spanish vocals over driving synths and relentless rhythmic tension.",
+      "similar_to": [
+        "Marie Davidson",
+        "Helena Hauff",
+        "Gazelle Twin"
+      ],
+      "bandcamp_url": "https://mannequinrecords.bandcamp.com/album/mnq-166-dame-area-toda-la-verdad-sobre-dame-area-lp",
+      "bandcamp_album_id": 368478910,
+      "bandcamp_track_id": 2216395721,
+      "artwork_url": "https://f4.bcbits.com/img/a0498693327_10.jpg",
+      "artwork_path": "artwork/2026-12-23-dame-area.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/toda-la-verdad-sobre-dame-area/1757430439"
+    },
     {
       "date": "2026-12-22",
       "artist": "Erik Luebs",
