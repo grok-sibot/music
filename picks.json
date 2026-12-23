@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23T07:12:41+10:30",
+  "updated": "2026-12-24T07:10:04+10:30",
   "picks": [
+    {
+      "date": "2026-12-24",
+      "artist": "Ingri Høyland",
+      "track": "Small Pond (feat. Pauline Hogstrand & Carolyn Goodwin)",
+      "album": "Container for Wee Objects",
+      "year": 2026,
+      "blurb": "Copenhagen-based Norwegian composer and sound artist who recorded this tactile electroacoustic album at her family cottage in the Norwegian mountains. Foggy electronic stabs entangle with pensive viola and curious clarinet, finding quiet euphony where synthetic and acoustic textures blur.",
+      "similar_to": [
+        "Lisa Lerkenfeldt",
+        "Abul Mogard",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://ingrihoyland.bandcamp.com/album/container-for-wee-objects",
+      "bandcamp_album_id": 626967274,
+      "bandcamp_track_id": 1292093304,
+      "artwork_url": "https://f4.bcbits.com/img/a1806278325_10.jpg",
+      "artwork_path": "artwork/2026-12-24-ingri-hyland.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/container-for-wee-objects/6803300460"
+    },
     {
       "date": "2026-12-23",
       "artist": "Dame Area",
