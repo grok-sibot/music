@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-24T07:10:04+10:30",
+  "updated": "2026-12-25T07:09:37+10:30",
   "picks": [
+    {
+      "date": "2026-12-25",
+      "artist": "Guedra Guedra",
+      "track": "The Arc of Three Colours",
+      "album": "MUTANT",
+      "year": 2025,
+      "blurb": "Casablanca-based producer Abdellah M. Hassak blends analogue synths, drum machines, and field recordings from across Morocco, Tanzania, and Guinea into kinetic, bass-heavy polyrhythms on his 2025 Smugglers Way album MUTANT. \"The Arc of Three Colours\" bounces with intricate percussion, warm dub weight, and constantly shifting melodic detail.",
+      "similar_to": [
+        "Daphni",
+        "Gold Panda",
+        "Kode9"
+      ],
+      "bandcamp_url": "https://guedraguedra.bandcamp.com/album/mutant",
+      "bandcamp_album_id": 854956463,
+      "bandcamp_track_id": 84911998,
+      "artwork_url": "https://f4.bcbits.com/img/a1481722093_10.jpg",
+      "artwork_path": "artwork/2026-12-25-guedra-guedra.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/the-arc-of-three-colours/1812711170?i=1812711175"
+    },
     {
       "date": "2026-12-24",
       "artist": "Ingri Høyland",
