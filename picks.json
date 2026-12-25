@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-25T07:09:37+10:30",
+  "updated": "2026-12-26T07:10:30+10:30",
   "picks": [
+    {
+      "date": "2026-12-26",
+      "artist": "Jorg Kuning",
+      "track": "Mercedes",
+      "album": "Elvers Pass",
+      "year": 2025,
+      "blurb": "Welshpool-via-Manchester modular producer Jorg Kuning makes bubbling, oddball IDM and wonky leftfield electro where synths mimic organic and animal vocal tones. Elvers Pass (Wisdom Teeth, 2025) is playful, intricate, and immediately recognizable.",
+      "similar_to": [
+        "brainwaltzera",
+        "Lusine",
+        "Barker"
+      ],
+      "bandcamp_url": "https://jorgkuning.bandcamp.com/album/elvers-pass",
+      "bandcamp_album_id": 945490482,
+      "bandcamp_track_id": 670649178,
+      "artwork_url": "https://f4.bcbits.com/img/a3940378083_10.jpg",
+      "artwork_path": "artwork/2026-12-26-jorg-kuning.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/mercedes/1792406508?i=1792406659"
+    },
     {
       "date": "2026-12-25",
       "artist": "Guedra Guedra",
