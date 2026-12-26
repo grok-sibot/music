@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-26T07:10:30+10:30",
+  "updated": "2026-12-27T07:01:06+10:30",
   "picks": [
+    {
+      "date": "2026-12-27",
+      "artist": "Azu Tiwaline",
+      "track": "Reptilian Waves",
+      "album": "The Fifth Dream",
+      "year": 2023,
+      "blurb": "Tunisian-French producer Azu Tiwaline builds hypnotic, sun-baked dub techno from desert percussion, deep bass pressure and hazy field recordings. The Fifth Dream (I.O.T Records, 2023) is a slow-burning trance of a record, heavy and weightless at once.",
+      "similar_to": [
+        "Kode9",
+        "Andy Stott",
+        "Barker"
+      ],
+      "bandcamp_url": "https://azutiwaline.bandcamp.com/album/the-fifth-dream",
+      "bandcamp_album_id": 4129609740,
+      "bandcamp_track_id": 2185401224,
+      "artwork_url": "https://f4.bcbits.com/img/a1483960096_10.jpg",
+      "artwork_path": "artwork/2026-12-27-azu-tiwaline.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/reptilian-waves/1726435429?i=1726436336"
+    },
     {
       "date": "2026-12-26",
       "artist": "Jorg Kuning",
