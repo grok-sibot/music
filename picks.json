@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-27T07:01:06+10:30",
+  "updated": "2026-12-28T07:04:03+10:30",
   "picks": [
+    {
+      "date": "2026-12-28",
+      "artist": "Emra Grid",
+      "track": "The Portal",
+      "album": "Mente",
+      "year": 2025,
+      "blurb": "Barcelona-based Sean Emra Grid makes dramatic, emotional sound-design electronics: semi-organic synths and acoustic textures crushed under heavy bass pressure. Mente, a CD maxi-EP for Opal Tapes (Sept 2025), is dark, cinematic and quietly beautiful.",
+      "similar_to": [
+        "Andy Stott",
+        "Abul Mogard",
+        "Aho Ssan"
+      ],
+      "bandcamp_url": "https://opaltapes.bandcamp.com/album/mente",
+      "bandcamp_album_id": 257246238,
+      "bandcamp_track_id": 1777177674,
+      "artwork_url": "https://f4.bcbits.com/img/a2314209728_10.jpg",
+      "artwork_path": "artwork/2026-12-28-emra-grid.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/the-portal/6771433640?i=6771433641"
+    },
     {
       "date": "2026-12-27",
       "artist": "Azu Tiwaline",
