@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-28T07:04:03+10:30",
+  "updated": "2026-12-29T07:03:25+10:30",
   "picks": [
+    {
+      "date": "2026-12-29",
+      "artist": "Tryphème",
+      "track": "Nightingale",
+      "album": "Odd Balade",
+      "year": 2024,
+      "blurb": "French producer-singer Tryphème came up through Lyon's electro scene (CPU, Central Processing Unit) and has turned to dark synth songwriting. Odd Balade (Impatience, 2024) blends medieval folk, gothic 80s wave and leftfield pop with her own vocals over shadowy synths.",
+      "similar_to": [
+        "Gazelle Twin",
+        "Helena Hauff",
+        "Lusine"
+      ],
+      "bandcamp_url": "https://trypheme.bandcamp.com/album/odd-balade",
+      "bandcamp_album_id": 2160811883,
+      "bandcamp_track_id": 1866502291,
+      "artwork_url": "https://f4.bcbits.com/img/a3602003537_10.jpg",
+      "artwork_path": "artwork/2026-12-29-trypheme.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/nightingale/1749670375?i=1749670377"
+    },
     {
       "date": "2026-12-28",
       "artist": "Emra Grid",
