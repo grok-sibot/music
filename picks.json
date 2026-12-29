@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T07:03:25+10:30",
+  "updated": "2026-12-30T07:06:05+10:30",
   "picks": [
+    {
+      "date": "2026-12-30",
+      "artist": "Proc Fiskal",
+      "track": "Disease Again",
+      "album": "Exchequer",
+      "year": 2026,
+      "blurb": "Edinburgh producer Joe Powers (ex-Hyperdub) stitches grime-cut vocals and skittering beats into lush folk strings and harp. His 2026 EP is his most melodic and pop-bright yet.",
+      "similar_to": [
+        "Gold Panda"
+      ],
+      "bandcamp_url": "https://procfiskal.bandcamp.com/album/exchequer",
+      "bandcamp_album_id": 2850464298,
+      "bandcamp_track_id": 2679477932,
+      "artwork_url": "https://f4.bcbits.com/img/a3365248199_10.jpg",
+      "artwork_path": "artwork/2026-12-30-proc-fiskal.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/disease-again/1864387840?i=1864387842"
+    },
     {
       "date": "2026-12-29",
       "artist": "Tryphème",
