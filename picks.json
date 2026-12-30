@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-30T07:06:05+10:30",
+  "updated": "2026-12-31T07:06:14+10:30",
   "picks": [
+    {
+      "date": "2026-12-31",
+      "artist": "Nondi_",
+      "track": "Death Juke",
+      "album": "Nondi...",
+      "year": 2026,
+      "blurb": "Johnstown, Pennsylvania producer Tatiana Triplin melts footwork and juke into hazy, lo-fi ambient daydreams. Her 2026 album follows the cult Planet Mu-adjacent Flood City Trax with even dreamier, wobblier tracks.",
+      "similar_to": [
+        "Kode9",
+        "Lusine",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://nondi.bandcamp.com/album/nondi",
+      "bandcamp_album_id": 2265864189,
+      "bandcamp_track_id": 868651162,
+      "artwork_url": "https://f4.bcbits.com/img/a2482741994_10.jpg",
+      "artwork_path": "artwork/2026-12-31-nondi.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/death-juke/1849746132?i=1849746269"
+    },
     {
       "date": "2026-12-30",
       "artist": "Proc Fiskal",
