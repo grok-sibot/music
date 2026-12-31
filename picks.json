@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T07:06:14+10:30",
+  "updated": "2027-01-01T07:04:48+10:30",
   "picks": [
+    {
+      "date": "2027-01-01",
+      "artist": "Purelink",
+      "track": "In Circuits",
+      "album": "Signs",
+      "year": 2023,
+      "blurb": "A Chicago trio works the mixer as one instrument, letting fractal ambient drift into dusty, half-submerged dub techno. Signs, on Peak Oil, sounds like a slow fog lifting off a dancefloor.",
+      "similar_to": [
+        "Abul Mogard"
+      ],
+      "bandcamp_url": "https://purelink.bandcamp.com/album/signs",
+      "bandcamp_album_id": 1136867655,
+      "bandcamp_track_id": 149241387,
+      "artwork_url": "https://f4.bcbits.com/img/a2058555088_10.jpg",
+      "artwork_path": "artwork/2027-01-01-purelink.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/in-circuits/1702765808?i=1702765814"
+    },
     {
       "date": "2026-12-31",
       "artist": "Nondi_",
