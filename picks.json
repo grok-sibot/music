@@ -1,6 +1,25 @@
 {
-  "updated": "2027-01-01T07:04:48+10:30",
+  "updated": "2027-01-02T07:09:06+10:30",
   "picks": [
+    {
+      "date": "2027-01-02",
+      "artist": "Bendik Giske",
+      "track": "Rhizome",
+      "album": "Bendik Giske",
+      "year": 2023,
+      "blurb": "Norwegian saxophonist who uses circular breathing and the clatter of his keypads to build hypnotic, pulsing loops. Produced by Beatrice Dillon, this self-titled record strips it back to pure pattern and breath.",
+      "similar_to": [
+        "Abul Mogard",
+        "Lisa Lerkenfeldt",
+        "Oneohtrix Point Never"
+      ],
+      "bandcamp_url": "https://bendikgiske.bandcamp.com/album/bendik-giske",
+      "bandcamp_album_id": 214373335,
+      "bandcamp_track_id": 560221050,
+      "artwork_url": "https://f4.bcbits.com/img/a2192246533_10.jpg",
+      "artwork_path": "artwork/2027-01-02-bendik-giske.jpg",
+      "apple_music_url": "https://music.apple.com/au/album/rhizome/1679578357?i=1679578668"
+    },
     {
       "date": "2027-01-01",
       "artist": "Purelink",
